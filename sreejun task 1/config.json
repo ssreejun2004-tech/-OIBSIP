@@ -1,0 +1,53 @@
+{
+  "assistant_name": "Nova",
+  "greeting": "Hello! How can I help you today?",
+  "language": "en-US",
+  "speech_rate": 170,
+  "default_city": "Trichy",
+  "units": "metric",
+  "contacts": {
+    "test": "https://www.accuweather.com/en/in/tiruchirappalli/190803/weather-forecast/190803"
+  },
+  "knowledge_base": {
+    "who made you": "I was built as a Python student project.",
+    "what is your name": "I'm Nova, your voice assistant."
+  },
+  "custom_commands": [
+    {
+      "phrase": "open youtube",
+      "action": "url",
+      "value": "https://www.youtube.com",
+      "response": "Opening YouTube."
+    },
+    {
+      "phrase": "tell me a joke",
+      "action": "say",
+      "value": "Why do programmers prefer dark mode? Because light attracts bugs."
+    },
+    {
+      "phrase": "Google",
+      "action": "url",
+      "value": "https://www.google.com/",
+      "response": "Opening Google"
+    },
+
+
+    {
+      "phrase": "chatgpt",
+      "action": "url",
+      "value": "https://chatgpt.com/",
+      "response": "Opening chatgpt"
+    }
+
+  ],
+  "app_commands": {},
+  "search_dirs": [
+    "Desktop",
+    "Documents",
+    "Downloads",
+    "Pictures",
+    "Videos",
+    "Music",
+    "~"
+  ]
+}
